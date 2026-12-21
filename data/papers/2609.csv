@@ -10288,3 +10288,5 @@ id,created,primary,mcats,nauth,flags
 2609.30567,2026-09-24,eess.SP,math.IT,2,
 2609.08635,2026-09-11,quant-ph,math.QA,4,
 2609.12335,2026-09-11,eess.SY,math.OC,2,
+2609.02559,2026-12-17,quant-ph,math.CO,5,
+2609.04544,2026-09-03,eess.SY,math.NA,2,ai:llm;ai:llm_full
