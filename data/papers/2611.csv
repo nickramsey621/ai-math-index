@@ -11063,3 +11063,5 @@ id,created,primary,mcats,nauth,flags
 2611.41906,2026-11-30,cs.LG,math.OC,4,ai:llm
 2611.31322,2026-12-03,q-bio.PE,math.PR,13,
 2611.28512,2026-11-21,cs.RO,math.OC,2,
+2611.21854,2026-11-16,stat.ME,math.NA,2,
+2611.31303,2026-11-22,cond-mat.stat-mech,math.MP;math.PR,1,
